@@ -4,86 +4,87 @@
 
 ![Logo](./bauh/view/resources/img/bauh.png)
 
-**Gerenciador gráfico de pacotes para Linux - Modificado para Python 3.10 via pyenv**
+**Graphical package manager for Linux - Modified for Python 3.10 via pyenv**
 
-[![Licença](https://img.shields.io/badge/Licen%C3%A7a-Zlib-brightgreen)](LICENSE)
+[![License](https://img.shields.io/badge/License-Zlib-brightgreen)](LICENSE)
 [![Python](https://img.shields.io/badge/Python-3.10-blue)](https://www.python.org/)
 
 </div>
 
 ---
 
-## 📋 Índice
+## 📋 Table of Contents
 
-- [Sobre o Projeto](#-sobre-o-projeto)
-- [Por que foi modificado?](#-por-que-foi-modificado)
-- [Características](#-características)
-- [Instalação Automática (Recomendado)](#-instala%C3%A7%C3%A3o-autom%C3%A1tica)
-- [Instalação Manual](#-instala%C3%A7%C3%A3o-manual)
-- [Uso](#-uso)
-- [Suporte](#-suporte)
-- [Licença](#-licen%C3%A7a)
-
----
-
-## 📖 Sobre o Projeto
-
-**bauh-modificado** é uma versão modificada do [bauh](https://github.com/vinifmor/bauh), um gerenciador gráfico de pacotes/aplicativos para Linux.
-
-### O que ele faz?
-
-É uma interface visual que permite gerenciar seus pacotes e aplicativos Linux de forma fácil, sem precisar usar linha de comando.
+- [About the Project](#-about-the-project)
+- [Why was it modified?](#-why-was-it-modified)
+- [Features](#-features)
+- [Automatic Installation (Recommended)](#-automatic-installation-recommended)
+- [Manual Installation](#-manual-installation)
+- [Usage](#-usage)
+- [Uninstallation](#-uninstallation)
+- [Troubleshooting](#-troubleshooting)
+- [License](#-license)
 
 ---
 
-## 🤔 Por que foi modificado?
+## 📖 About the Project
 
-O bauh original funciona perfeitamente com **Python 3.10 e 3.11**, porém o **Arch Linux** já está na versão **Python 3.14**, o que causa **incompatibilidade** e o aplicativo simplesmente **não inicia**.
+**bauh-modificado** is a modified version of [bauh](https://github.com/vinifmor/bauh), a graphical interface for managing your Linux software (packages/applications).
 
-### A solução
+### What does it do?
 
-Este projeto resolve o problema criando um **ambiente virtual isolado** usando **pyenv** com **Python 3.10**, garantindo:
-- ✅ Compatibilidade total com Arch Linux
-- ✅ Nenhum conflito com o Python do sistema
-- ✅ Instalação automática de todas as dependências
-- ✅ Atualizações fáceis
+It's a visual interface that allows you to manage your Linux packages and applications easily, without using the command line.
 
 ---
 
-## ✨ Características
+## 🤔 Why was it modified?
 
-| Recurso | Descrição |
-|---------|-----------|
-| 🎨 **Interface Gráfica** | Design moderno e intuitivo |
-| 📦 **Multi-formato** | Suporte a AppImage, Arch/AUR, Flatpak, Snap e Web Apps |
-| 🔄 **Atualizações** | Verifica e instala atualizações de forma visual |
-| 💾 **Backup** | Integração com Timeshift para backup antes de alterações |
-| 🖥️ **Modo Bandeja** | Funciona em segundo plano na bandeja do sistema |
-| 🧹 **Cache Inteligente** | Dados em cache para inicialização rápida |
-| 🌍 **Tradução** | Suporte a múltiplos idiomas |
-| 🎨 **Temas** | Temas claros e escuros customizáveis |
+The original bauh works perfectly with **Python 3.10 and 3.11**, but **Arch Linux** is now on **Python 3.14**, which causes **incompatibility** and the application simply **doesn't start**.
 
-### Formatos suportados
+### The solution
 
-- **AppImage** - Aplicativos portáteis
-- **Arch packages / AUR** - Pacotes do Arch Linux
-- **Flatpak** - Empacotamento universal
-- **Snap** - Pacotes Snap
-- **Web Apps** - Aplicações web convertidas em desktop
+This project solves the problem by creating an **isolated virtual environment** using **pyenv** with **Python 3.10**, ensuring:
+- ✅ Full compatibility with Arch Linux
+- ✅ No conflicts with system Python
+- ✅ Automatic installation of all dependencies
+- ✅ Easy updates
 
 ---
 
-## ⚡ Instalação Automática (Recomendado)
+## ✨ Features
 
-### Uma linha (execute como usuário normal):
+| Feature | Description |
+|---------|-------------|
+| 🎨 **Graphical Interface** | Modern and intuitive design |
+| 📦 **Multi-format** | Support for AppImage, Arch/AUR, Flatpak, Snap and Web Apps |
+| 🔄 **Updates** | Check and install updates visually |
+| 💾 **Backup** | Integration with Timeshift for backup before changes |
+| 🖥️ **Tray Mode** | Runs in background in system tray |
+| 🧹 **Smart Cache** | Cached data for fast initialization |
+| 🌍 **Translation** | Support for multiple languages |
+| 🎨 **Themes** | Customizable light and dark themes |
+
+### Supported formats
+
+- **AppImage** - Portable applications
+- **Arch packages / AUR** - Arch Linux packages
+- **Flatpak** - Universal packaging
+- **Snap** - Snap packages
+- **Web Apps** - Web applications converted to desktop
+
+---
+
+## ⚡ Automatic Installation (Recommended)
+
+### One line (run as normal user):
 
 ```bash
-curl -sSL https://raw.githubusercontent.com/lucasgertke11-bot/bauh_venv/main/install.sh | bash
+curl -sSL https://raw.githubusercontent.com/lucasgertke11-bot/bauh-modificado/main/install.sh | bash
 ```
 
-> ⚠️ **Importante:** Substitua `lucasgertke11-bot` pelo seu nome de usuário do GitHub.
+> ⚠️ **Important:** Replace `lucasgertke11-bot` with your GitHub username.
 
-### Ou clone e execute:
+### Or clone and run:
 
 ```bash
 git clone https://github.com/lucasgertke11-bot/bauh-modificado.git
@@ -92,37 +93,37 @@ chmod +x install.sh
 ./install.sh
 ```
 
-### O que a instalação automática faz:
+### What automatic installation does:
 
-1. ✅ Verifica e instala dependências do sistema (git, base-devel)
-2. ✅ Instala o pyenv (se necessário)
-3. ✅ Instala Python 3.10.13 via pyenv
-4. ✅ Cria ambiente virtual isolado
-5. ✅ Instala todas as dependências do bauh
-6. ✅ Copia arquivos para `/usr/local/share/bauh`
-7. ✅ Cria atalhos no menu do sistema
-8. ✅ Instala ícones
+1. ✅ Checks and installs system dependencies (git, base-devel)
+2. ✅ Installs pyenv (if needed)
+3. ✅ Installs Python 3.10.13 via pyenv
+4. ✅ Creates isolated virtual environment
+5. ✅ Installs all bauh dependencies
+6. ✅ Copies files to `/usr/local/share/bauh`
+7. ✅ Creates shortcuts in system menu
+8. ✅ Installs icons
 
 ---
 
-## 📖 Instalação Manual
+## 📖 Manual Installation
 
-Se preferir instalar manualmente:
+If you prefer to install manually:
 
-### 1. Instale as dependências do sistema:
+### 1. Install system dependencies:
 
 ```bash
 sudo pacman -S --needed git python python-pip base-devel
 ```
 
-### 2. Clone o repositório:
+### 2. Clone the repository:
 
 ```bash
 git clone https://github.com/lucasgertke11-bot/bauh-modificado.git
 cd bauh-modificado
 ```
 
-### 3. Execute o instalador:
+### 3. Run the installer:
 
 ```bash
 sudo python3 installer.py
@@ -130,94 +131,94 @@ sudo python3 installer.py
 
 ---
 
-## 🚀 Uso
+## 🚀 Usage
 
-### Iniciar o aplicativo:
+### Start the application:
 
 ```bash
 bauh
 ```
 
-### Iniciar em modo bandeja (segundo plano):
+### Start in tray mode (background):
 
 ```bash
 bauh-tray
 ```
 
-### Verificar atualizações:
+### Check for updates:
 
 ```bash
 bauh-cli updates
 ```
 
-### Ver ajuda:
+### View help:
 
 ```bash
 bauh --help
 ```
 
-### Opções disponíveis:
+### Available options:
 
-| Opção | Descrição |
-|-------|-----------|
-| `--tray` | Inicia minimizado na bandeja do sistema |
-| `--settings` | Abre apenas as configurações |
-| `--logs` | Habilita logs para debugging |
-| `--offline` | Modo offline |
-| `--suggestions` | Força carregamento de sugestões |
-
----
-
-## 📁 Estrutura de Arquivos
-
-Após a instalação, os arquivos são organizados assim:
-
-```
-/usr/local/share/bauh/          # Código fonte
-~/.local/share/bauh/venv/       # Ambiente virtual Python
-~/.config/bauh/                 # Configurações do usuário
-~/.cache/bauh/                  # Cache e dados temporários
-/usr/local/bin/bauh             # Atalho principal
-/usr/local/bin/bauh-tray        # Atalho modo bandeja
-```
+| Option | Description |
+|--------|-------------|
+| `--tray` | Start minimized in system tray |
+| `--settings` | Open only settings |
+| `--logs` | Enable logs for debugging |
+| `--offline` | Offline mode |
+| `--suggestions` | Force loading suggestions |
 
 ---
 
-## ⚙️ Configurações
+## 📁 File Structure
 
-As configurações ficam em `~/.config/bauh/config.yml`.
+After installation, files are organized like this:
 
-### Exemplos de configuração:
+```
+/usr/local/share/bauh/          # Source code
+~/.local/share/bauh/venv/       # Python virtual environment
+~/.config/bauh/                 # User configurations
+~/.cache/bauh/                  # Cache and temporary data
+/usr/local/bin/bauh             # Main shortcut
+/usr/local/bin/bauh-tray        # Tray mode shortcut
+```
+
+---
+
+## ⚙️ Configuration
+
+Settings are in `~/.config/bauh/config.yml`.
+
+### Configuration examples:
 
 ```yaml
 download:
-  icons: true                    # Baixar ícones
-  multithreaded: true             # Download multithread
+  icons: true                    # Download icons
+  multithreaded: true            # Multithreaded download
 
 ui:
-  theme: 'light'                  # Tema: light ou dark
-  scale_factor: 1.0              # Escala da interface
+  theme: 'light'                 # Theme: light or dark
+  scale_factor: 1.0              # Interface scale
 
 updates:
-  check_interval: 5              # Intervalo de verificação (minutos)
+  check_interval: 5              # Check interval (minutes)
 
 backup:
-  enabled: true                  # Backup com Timeshift
+  enabled: true                  # Backup with Timeshift
 ```
 
 ---
 
-## 🔧 Solução de Problemas
+## 🔧 Troubleshooting
 
-### "bauh: comando não encontrado"
+### "bauh: command not found"
 
-Reinicie o terminal ou execute:
+Restart your terminal or run:
 
 ```bash
 source ~/.bashrc
 ```
 
-### Problemas com pyenv
+### Problems with pyenv
 
 ```bash
 export PYENV_ROOT="$HOME/.pyenv"
@@ -225,31 +226,31 @@ export PATH="$PYENV_ROOT/bin:$PATH"
 eval "$(pyenv init -)"
 ```
 
-### Reinstalar completamente:
+### Completely reinstall:
 
 ```bash
-# Desinstala versão anterior
+# Uninstall previous version
 bauh --reset
 
-# Limpa ambiente
+# Clean environment
 rm -rf ~/.local/share/bauh
 
-# Executa instalador novamente
-sudo python3 /caminho/para/installer.py
+# Run installer again
+sudo python3 /path/to/installer.py
 ```
 
 ---
 
-## 📝 Desinstalação
+## 📝 Uninstallation
 
 ```bash
-# Remove arquivos de configuração e cache
+# Remove configuration and cache files
 bauh --reset
 
-# Remove instalação do sistema
+# Remove system installation
 sudo pip uninstall bauh -y
 
-# Remove arquivos do sistema
+# Remove system files
 sudo rm -rf /usr/local/share/bauh
 sudo rm /usr/local/bin/bauh
 sudo rm /usr/local/bin/bauh-tray
@@ -260,37 +261,37 @@ sudo rm /usr/local/share/icons/hicolor/*/apps/bauh.*
 
 ---
 
-## 🤝 Contribuir
+## 🤝 Contributing
 
-1. Fork este repositório
-2. Crie uma branch para sua feature (`git checkout -b feature/nova-feature`)
-3. Commit suas mudanças (`git commit -m 'Adiciona nova feature'`)
-4. Push para a branch (`git push origin feature/nova-feature`)
-5. Abra um Pull Request
-
----
-
-## 📄 Licença
-
-Este projeto está sob a licença Zlib. Veja o arquivo [LICENSE](LICENSE) para mais detalhes.
+1. Fork this repository
+2. Create a branch for your feature (`git checkout -b feature/new-feature`)
+3. Commit your changes (`git commit -m 'Add new feature'`)
+4. Push to the branch (`git push origin feature/new-feature`)
+5. Open a Pull Request
 
 ---
 
-## 🙏 Créditos
+## 📄 License
 
-- **bauh original**: [vinifmor/bauh](https://github.com/vinifmor/bauh)
-- **Autor do bauh-modificado**: [lucasgertke11-bot](https://github.com/lucasgertke11-bot)
+This project is under the Zlib license. See the [LICENSE](LICENSE) file for more details.
 
 ---
 
-## ⭐ Mostre seu apoio
+## 🙏 Credits
 
-Se este projeto te ajudou, deixe uma ⭐!
+- **Original bauh**: [vinifmor/bauh](https://github.com/vinifmor/bauh)
+- **bauh-modificado author**: [lucasgertke11-bot](https://github.com/lucasgertke11-bot)
+
+---
+
+## ⭐ Show your support
+
+If this project helped you, leave a ⭐!
 
 ---
 
 <div align="center">
 
-Feito com ❤️ para a comunidade Arch Linux
+Made with ❤️ for the Arch Linux community
 
 </div>
